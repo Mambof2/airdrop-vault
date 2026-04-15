@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(#0a0f1f, #0d1b2a);
+  color: white;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.btn-primary {
+  background: linear-gradient(to right, blue, purple);
+  border: none;
+  padding: 10px;
+  color: white;
+  border-radius: 8px;
+}
+
+.btn-outline {
+  border: 1px solid #4ea1ff;
+  background: transparent;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.hero {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.tiers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.tier {
+  background: #111827;
+  padding: 20px;
+  border-radius: 16px;
+  transition: 0.3s;
+}
+
+.tier:hover {
+  transform: scale(1.05);
+}
+
+.info {
+  max-width: 600px;
+  margin: auto;
+  background: #111827;
+  padding: 20px;
+  border-radius: 12px;
+}
